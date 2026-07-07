@@ -1,0 +1,44 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+env/
+venv/
+.venv/
+ENV/
+env.bak/
+venv.bak/
+
+# 虚拟环境
+model-test/
+streamlit_env/
+
+# 向量索引（大文件）
+vector_index/
+*.index
+*.pkl
+
+# 模型文件（大文件）
+models/
+*.bin
+*.safetensors
+
+# 环境变量
+.env
+api密钥.txt
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# 日志
+*.log
+feedback.jsonl
+
+# 系统文件
+.DS_Store
+Thumbs.db
